@@ -1,6 +1,5 @@
 ## _Welcome to the Project-1!_
 ## _Pictures_
-!(Images/Bharath.jpg)
 
 ## _The Team_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
