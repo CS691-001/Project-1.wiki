@@ -1,4 +1,4 @@
-## Welcome to the Project-1!
+## _Welcome to the Project-1!_
 ## _The Team_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
