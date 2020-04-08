@@ -3,9 +3,10 @@
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg) 
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Sunil.jpg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
-![](https://github.com/CS691-001/Project-1/blob/master/Images/Sunil.jpg)
+
 
 ## _The Team (clockwise)_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
