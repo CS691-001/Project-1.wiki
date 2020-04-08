@@ -6,13 +6,13 @@
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
 
-## _The Team_
+## _The Team (clockwise)_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
-_Sunil Kumar_ (sm12210n@pace.edu) <br> 
-_Rahul Shah_ (rs15193n@pace.edu) <br>
 _Pranav Kullappa_ (pk73658n@pace.edu) 
+_Rahul Shah_ (rs15193n@pace.edu) <br>
+_Sunil Kumar_ (sm12210n@pace.edu) <br> 
 ***
 
 
