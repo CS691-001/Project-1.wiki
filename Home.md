@@ -10,7 +10,7 @@
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
-_Pranav Kullappa_ (pk73658n@pace.edu) 
+_Pranav Kullappa_ (pk73658n@pace.edu) <br>
 _Rahul Shah_ (rs15193n@pace.edu) <br>
 _Sunil Kumar_ (sm12210n@pace.edu) <br> 
 ***
