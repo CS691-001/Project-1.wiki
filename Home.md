@@ -1,15 +1,23 @@
 ## _Welcome to the Project-1!_
 ## _Pictures_
-![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpg) ![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg) 
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpg)
 _indira Priya_
-![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg) ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg) 
+_Kartik Kannan_
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)
+Sai Bharath Reddy V
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg) 
+_Rahul Shah_
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
+_Pranav Kullappa_ 
+
 ## _The Team_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
-_Sunil_ (sm12210n@pace.edu) <br> 
-_Rahul_ (rs15193n@pace.edu) <br>
-_Pranav_ (pk73658n@pace.edu) 
+_Sunil Kumar_ (sm12210n@pace.edu) <br> 
+_Rahul Shah_ (rs15193n@pace.edu) <br>
+_Pranav Kullappa_ (pk73658n@pace.edu) 
 ***
 
 
