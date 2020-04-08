@@ -1,6 +1,7 @@
 ## _Welcome to the Project-1!_
 ## _Pictures_
-![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg) ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpeg)![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg)![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg)
 ## _The Team_
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
