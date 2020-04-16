@@ -58,7 +58,13 @@ Presentation 1: [Presentation 1 ](https://docs.google.com/presentation/d/1N7ap6K
 
 Presentation 2: [Presentation 2](https://docs.google.com/presentation/d/1wBmW2xl-c3YFRODxQf4EAToAKVlEZVK5DYv-knkiyUw/edit?usp=sharing)
 
+***
+## _COMMUNICATION_
+***
 
+***
+## _RETROSPECTIVE_
+***
 
 
 ***
