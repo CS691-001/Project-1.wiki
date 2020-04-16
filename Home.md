@@ -9,7 +9,7 @@
 
 ***
 ## _The Team (clockwise)_
-***
+
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
@@ -18,12 +18,11 @@ _Rahul Shah_ (rs15193n@pace.edu) <br>
 _Sunil Kumar_ (sm12210n@pace.edu) <br> 
 ***
 
-
 ***
 ## _DESCRIPTION_
-***
+
 Navigation Application with AI Project is an application that helps the end-users to locate a picture and other such information related to the picture which is taken as an input. (address details, travel duration, office hours, redirecting to the website, etc). 
-***
+
 
 
 
