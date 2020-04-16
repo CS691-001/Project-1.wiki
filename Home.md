@@ -7,8 +7,9 @@
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
 
-
+***
 ## _The Team (clockwise)_
+***
 _Indira Priyadarshini_ (is13658n@pace.edu) <br>
 _Kartik Kannan_ (kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
@@ -22,7 +23,7 @@ _Sunil Kumar_ (sm12210n@pace.edu) <br>
 ## _DESCRIPTION_
 ***
 Navigation Application with AI Project is an application that helps the end-users to locate a picture and other such information related to the picture which is taken as an input. (address details, travel duration, office hours, redirecting to the website, etc). 
-
+***
 
 
 
@@ -48,7 +49,7 @@ Navigation Application with AI Project is an application that helps the end-user
 3. Scanning and uploading the picture.
 4. Receive information based on picture. (location hours, website, other information)
 5. Browse through location listings.
-
+***
 
 ***
 ## _PRESENTATIONS_
@@ -57,6 +58,7 @@ Navigation Application with AI Project is an application that helps the end-user
 Presentation 1: [Presentation 1 ](https://docs.google.com/presentation/d/1N7ap6KrBJAGWJAJQUebLvuHEptoZ-uG8KUWWGe7Xkak/edit?usp=sharing)
 
 Presentation 2: [Presentation 2](https://docs.google.com/presentation/d/1wBmW2xl-c3YFRODxQf4EAToAKVlEZVK5DYv-knkiyUw/edit?usp=sharing)
+***
 
 ***
 ## _COMMUNICATION_
