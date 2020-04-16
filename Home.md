@@ -51,9 +51,9 @@ Navigation Application with AI Project is an application that helps the end-user
 ## _PRESENTATIONS_
 
 
-Presentation 1: [Presentation 1 ](https://docs.google.com/presentation/d/1N7ap6KrBJAGWJAJQUebLvuHEptoZ-uG8KUWWGe7Xkak/edit?usp=sharing)
+Presentation 1: [Presentation 1 ](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%201.pptx)
 
-Presentation 2: [Presentation 2](https://docs.google.com/presentation/d/1wBmW2xl-c3YFRODxQf4EAToAKVlEZVK5DYv-knkiyUw/edit?usp=sharing)
+Presentation 2: [Presentation 2](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%202.pptx)
 ***
 
 
