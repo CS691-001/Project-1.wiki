@@ -47,6 +47,7 @@ Navigation Application with AI Project is an application that helps the end-user
 5. Browse through location listings.
 ***
 
+## _Technical Paper_
 
 ## _PRESENTATIONS_
 
