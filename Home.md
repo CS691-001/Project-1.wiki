@@ -49,6 +49,8 @@ Navigation Application with AI Project is an application that helps the end-user
 
 ## _TECHNICAL PAPER_
 
+Paper: (https://github.com/CS691-001/Project-1/blob/master/Technical%20Paper/Navigo.pdf)
+
 ## _PRESENTATIONS_
 
 
