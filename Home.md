@@ -32,7 +32,8 @@ _Project Management Implementations:_
 * _Agile Methodologies_
 * _Scrum Framework_
 
-_Source Code Management: Github_
+_Source Code Management:_
+* Github_
 
 _Programming Languages:_
 * _Java_
@@ -41,7 +42,8 @@ _Programming Languages:_
 * _CSS_
 * _JavaScript_
 
-_Database and Web Hosting: Bluehost and Google Firebase_
+_Database and Web Hosting:_ 
+* Bluehost and Google Firebase_
 
 _Machine Learning Tools:_
 * _Google Colaboratory and GPU Resources_
@@ -50,10 +52,10 @@ _Machine Learning Tools:_
 ## _ARCHITECTURE AND DESIGN_
 
 _Front End:_
-_Bluehost Web Hosting_
-_User Login Page_
-_User Registration Page_
-_Chatbot Text Window_
+* _Bluehost Web Hosting_
+* _User Login Page_
+* _User Registration Page_
+* _Chatbot Text Window_
 ***
 ## _TEST CASES_
 
