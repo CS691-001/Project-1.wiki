@@ -62,12 +62,14 @@ Presentation 2: [Presentation 2](https://github.com/CS691-001/Project-1/blob/mas
 
 ## _COMMUNICATION_
 ***
+Webex
+Zoom
+Jira
+
+## _MINUTES OF MEETING_
+
 ## _RETROSPECTIVE_
 ***
-## _Liked it?_ 
-:star: this Repo 
-***
-
 
 ## _Screenshots_ :camera:
 ***
