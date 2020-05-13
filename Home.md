@@ -85,7 +85,6 @@ _Semester 1_
 * [_Sprint Log 4_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Semester%201/Sprint%20Log%20-%204.pdf)
 ***
 ## _BURNDOWN CHARTS_
-
 ***
 
 
@@ -95,10 +94,9 @@ _Paper:_ [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Technical
 ***
 ## _PRESENTATIONS_
 
+* [_Presentation 1_](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%201.pptx)
 
-Presentation 1: [Presentation 1 ](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%201.pptx)
-
-Presentation 2: [Presentation 2](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%202.pptx)
+* [_Presentation 2_](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%202.pptx)
 ***
 
 
