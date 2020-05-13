@@ -11,17 +11,25 @@
 ## _The Team (clockwise)_
 
 _Indira Priyadarshini - Product Owner/Scrum Master_ (is13658n@pace.edu) <br>
-_Kartik Kannan_ _-_ _Database Admin_(kk96691n@pace.edu) <br>
-_Sai Bharath Reddy V_ (sv90693n@pace.edu) <br>
-_Pranav Kullappa_ (pk73658n@pace.edu) <br>
-_Rahul Shah_ (rs15193n@pace.edu) <br>
-_Sunil Kumar_ (sm12210n@pace.edu) <br> 
+_Kartik Kannan - Database Admin_(kk96691n@pace.edu) <br>
+_Sai Bharath Reddy V - Backend Developer_ (sv90693n@pace.edu) <br>
+_Pranav Kullappa - Tester_ (pk73658n@pace.edu) <br>
+_Rahul Shah - Backend Developer_ (rs15193n@pace.edu) <br>
+_Sunil Kumar - Frontend/Backend Developer_(sm12210n@pace.edu) <br> 
 ***
 ## _DESCRIPTION_
 
-Navigation Application with AI Project is an application that helps the end-users to locate a picture and other such information related to the picture which is taken as an input. (address details, travel duration, office hours, redirecting to the website, etc). 
+Navigo is an application that helps the end-users to take a picture and provides information related to the picture (address details, Contact info, travel duration, Travel Directions, Travel cost, fares, office hours, Hotels nearby redirecting to the website, etc). The end-users have multiple options such as Scanning a picture, searching and also can use voice recognition for quick search. This application combines all applications such has maps, places to visit, hotels Recommendations. The computer science framework of this application consists of machine learning, artificial intelligence, model training and testing, and natural language processing.
+
+The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals. 
 ***
 
+## _CALENDER_
+
+##_TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
+_Project Management Implementations:_
+*_Agile Methodologies_
+*_Scrum Framework_
 
 
 
