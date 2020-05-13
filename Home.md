@@ -33,7 +33,7 @@ _Project Management Implementations:_
 * _Scrum Framework_
 
 _Source Code Management:_
-* Github_
+* _Github_
 
 _Programming Languages:_
 * _Java_
@@ -43,11 +43,11 @@ _Programming Languages:_
 * _JavaScript_
 
 _Database and Web Hosting:_ 
-* Bluehost and Google Firebase_
+* _Bluehost and Google Firebase_
 
 _Machine Learning Tools:_
 * _Google Colaboratory and GPU Resources_
-* _Amazon AWS - Lexa, Rekognition
+* _Amazon AWS - Lexa, Rekognition_
 ***
 ## _ARCHITECTURE AND DESIGN_
 
@@ -72,11 +72,11 @@ _Front End:_
 
 ## _MVP_
 
-1. Creating an account(sign up) and login.
-2. Performing image search based on user's input.
-3. Scanning and uploading the picture.
-4. Receive information based on picture. (location hours, website, other information)
-5. Browse through location listings.
+_1. Creating an account(sign up) and login._
+_2. Performing image search based on user's input._
+_3. Scanning and uploading the picture._
+_4. Receive information based on picture. (location hours, website, other information)_
+_5. Browse through location listings._
 ***
 
 ## _SPRINTS_
@@ -104,9 +104,9 @@ _Paper:_ [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Technical
 
 ## _COMMUNICATION_
 ***
-Webex
-Zoom
-Jira
+* _Webex_
+* _Zoom_
+* _Jira_
 ***
 ## _MINUTES OF MEETING_
 
