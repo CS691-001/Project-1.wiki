@@ -19,9 +19,9 @@ _Sunil Kumar - Frontend/Backend Developer_(sm12210n@pace.edu) <br>
 ***
 ## _DESCRIPTION_
 
-Navigo is an application that helps the end-users to take a picture and provides information related to the picture (address details, Contact info, travel duration, Travel Directions, Travel cost, fares, office hours, Hotels nearby redirecting to the website, etc). The end-users have multiple options such as Scanning a picture, searching and also can use voice recognition for quick search. This application combines all applications such has maps, places to visit, hotels Recommendations. The computer science framework of this application consists of machine learning, artificial intelligence, model training and testing, and natural language processing.
+_Navigo is an application that helps the end-users to take a picture and provides information related to the picture (address details, Contact info, travel duration, Travel Directions, Travel cost, fares, office hours, Hotels nearby redirecting to the website, etc). The end-users have multiple options such as Scanning a picture, searching and also can use voice recognition for quick search. This application combines all applications such has maps, places to visit, hotels Recommendations. The computer science framework of this application consists of machine learning, artificial intelligence, model training and testing, and natural language processing._
 
-The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals. 
+_The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals._
 ***
 
 ## _CALENDER_
@@ -78,6 +78,7 @@ _Chatbot Text Window_
 ***
 
 ## _SPRINTS_
+_Semester 1_
 
 ***
 ## _BURNDOWN CHARTS_
@@ -87,7 +88,7 @@ _Chatbot Text Window_
 
 ## _TECHNICAL PAPER_
 
-Paper: [Navigo](https://github.com/CS691-001/Project-1/blob/master/Technical%20Paper/Navigo.pdf)
+Paper: [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Technical%20Paper/Navigo.pdf)
 ***
 ## _PRESENTATIONS_
 
