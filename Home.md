@@ -53,6 +53,9 @@ _Machine Learning Tools:_
 
 _Front End:_
 * _Bluehost Web Hosting_
+* _Landing Page_
+* _About us Page_
+* _Contact Page_
 * _User Login Page_
 * _User Registration Page_
 * _Chatbot Text Window_
@@ -72,11 +75,11 @@ _Front End:_
 
 ## _MVP_
 
-_1. Creating an account(sign up) and login._
-_2. Performing image search based on user's input._
-_3. Scanning and uploading the picture._
-_4. Receive information based on picture. (location hours, website, other information)_
-_5. Browse through location listings._
+* _Creating an account(sign up) and login._
+* _Performing image search based on user's input._
+* _Scanning and uploading the picture._
+* _4Receive information based on picture. (location hours, website, other information)_
+* _5. Browse through location listings._
 ***
 
 ## _SPRINTS_
