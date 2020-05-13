@@ -31,10 +31,28 @@ _Project Management Implementations:_
 * _Agile Methodologies_
 * _Scrum Framework_
 
+_Source Code Management: Github_
 
+_Programming Languages:_
+* _Java_
+* _Tensorflow_
+* _HTML_
+* _CSS_
+* _JavaScript_
 
+_Database and Web Hosting: Bluehost and Google Firebase_
 
+_Machine Learning Tools:_
+* _Google Colaboratory and GPU Resources_
+* _Amazon AWS - Lexa, Rekognition
 
+## _ARCHITECTURE AND DESIGN_
+
+_Front End:_
+_Bluehost Web Hosting_
+_User Login Page_
+_User Registration Page_
+_Chatbot Text Window_
 
 ## _TEST CASES_
 
@@ -47,6 +65,8 @@ _Project Management Implementations:_
 ## _ACCEPTANCE CRITERIA_
 
 ***
+
+
 ## _MVP_
 
 1. Creating an account(sign up) and login.
@@ -55,6 +75,14 @@ _Project Management Implementations:_
 4. Receive information based on picture. (location hours, website, other information)
 5. Browse through location listings.
 ***
+
+## _SPRINTS_
+
+***
+## _BURNDOWN CHARTS_
+
+***
+
 
 ## _TECHNICAL PAPER_
 
