@@ -78,8 +78,8 @@ _Front End:_
 * _Creating an account(sign up) and login._
 * _Performing image search based on user's input._
 * _Scanning and uploading the picture._
-* _4Receive information based on picture. (location hours, website, other information)_
-* _5. Browse through location listings._
+* _Receive information based on picture. (location hours, website, other information)_
+* _Browse through location listings._
 ***
 
 ## _SPRINTS_
