@@ -26,6 +26,7 @@ The Application comes with a chatbot that simulates interactive human conversati
 
 ## _CALENDER_
 
+***
 ## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
 _Project Management Implementations:_
 * _Agile Methodologies_
@@ -45,7 +46,7 @@ _Database and Web Hosting: Bluehost and Google Firebase_
 _Machine Learning Tools:_
 * _Google Colaboratory and GPU Resources_
 * _Amazon AWS - Lexa, Rekognition
-
+***
 ## _ARCHITECTURE AND DESIGN_
 
 _Front End:_
@@ -53,7 +54,7 @@ _Bluehost Web Hosting_
 _User Login Page_
 _User Registration Page_
 _Chatbot Text Window_
-
+***
 ## _TEST CASES_
 
 
@@ -87,7 +88,7 @@ _Chatbot Text Window_
 ## _TECHNICAL PAPER_
 
 Paper: [Navigo](https://github.com/CS691-001/Project-1/blob/master/Technical%20Paper/Navigo.pdf)
-
+***
 ## _PRESENTATIONS_
 
 
@@ -102,13 +103,16 @@ Presentation 2: [Presentation 2](https://github.com/CS691-001/Project-1/blob/mas
 Webex
 Zoom
 Jira
-
+***
 ## _MINUTES OF MEETING_
 
+***
 ## _RETROSPECTIVE_
+
 ***
 
 ## _Screenshots_ :camera:
+
 ***
 
 
