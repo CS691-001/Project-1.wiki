@@ -26,10 +26,7 @@ The Application comes with a chatbot that simulates interactive human conversati
 
 ## _CALENDER_
 
-##_TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
-_Project Management Implementations:_
-*_Agile Methodologies_
-*_Scrum Framework_
+## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
 
 
 
