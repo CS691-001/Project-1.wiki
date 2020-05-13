@@ -1,5 +1,5 @@
-## _Welcome to the Project-1!_
-## _Pictures_
+## _WELCOME TO NAVIGO!_
+## _PICTURES_
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg) 
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)
@@ -8,7 +8,7 @@
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
 ***
 
-## _The Team (clockwise)_
+## _THE TEAM (clockwise)_
 
 _Indira Priyadarshini - Product Owner/Scrum Master_ (is13658n@pace.edu) <br>
 _Kartik Kannan - Database Admin_(kk96691n@pace.edu) <br>
