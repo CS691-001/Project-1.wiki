@@ -33,7 +33,7 @@ _Project Management Implementations:_
 
 _Source Code Management: Github_
 
-_Programming Languages:
+_Programming Languages:_
 * _Java_
 * _Tensorflow_
 * _HTML_
