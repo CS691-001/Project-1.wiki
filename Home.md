@@ -109,7 +109,8 @@ _Paper:_ [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Technical
 ***
 * _Webex_
 * _Zoom_
-* _Jira_
+* _In-class_
+* _Gmail_
 ***
 ## _MINUTES OF MEETING_
 
