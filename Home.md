@@ -128,7 +128,7 @@ _Semester 1_
 ## _RETROSPECTIVE_
 _Semester 1_
 * [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Retrospectives/Sprint1%20-%20Navigo.pdf)
-* [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Retrospectives/Sprint2%20-%20Navigo.pdf)
+* [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Retrospectives/Sprint2%20-%20Navigo.pdf)
 ***
 
 
