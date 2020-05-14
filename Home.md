@@ -123,6 +123,15 @@ _Semester 1_
 
 ***
 ## _MINUTES OF MEETING_
+_Semester 1_
+* [_MOM 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_1.pdf)
+* [_MOM 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_2.pdf)
+* [_MOM 3_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_3.pdf)
+* [_MOM 4_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_4.pdf)
+* [_MOM 5_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_5.pdf)
+* [_MOM 6_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_6.pdf)
+* [_MOM 7_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_7.pdf)
+* [_MOM 8_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_8.pdf)
 
 ***
 ## _RETROSPECTIVE_
