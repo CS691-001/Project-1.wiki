@@ -23,7 +23,9 @@ _Navigo is an application that helps the end-users to take a picture and provide
 
 _The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals._
 ***
-
+## _POSTER_
+![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Poster.png)
+***
 ## _CALENDER_
 
 ***
@@ -126,9 +128,7 @@ _Semester 1_
 
 ***
 
-## _Screenshots_ :camera:
 
-***
 
 
 
