@@ -23,9 +23,7 @@ _Navigo is an application that helps the end-users to take a picture and provide
 
 _The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals._
 ***
-## _POSTER_
-![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Poster.png)
-***
+
 
 ## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
 _Project Management Implementations:_
@@ -119,7 +117,7 @@ _Semester 1_
 * _In-class_
 * _Gmail_
 ***
-## _CALENDER_
+## _CALENDAR_
 
 ***
 ## _MINUTES OF MEETING_
@@ -138,6 +136,9 @@ _Semester 1_
 _Semester 1_
 * [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Sprint1%20-%20Navigo.pdf)
 * [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Sprint2%20-%20Navigo.pdf)
+***
+## _POSTER_
+![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Poster.png)
 ***
 
 
