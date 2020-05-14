@@ -118,6 +118,8 @@ _Semester 1_
 * _Gmail_
 ***
 ## _CALENDAR_
+_Semester 1_
+* [_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-1.pdf)
 
 ***
 ## _MINUTES OF MEETING_
