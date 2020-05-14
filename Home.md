@@ -114,7 +114,6 @@ _Semester 1_
 
 
 ## _COMMUNICATION_
-***
 * _Webex_
 * _Zoom_
 * _In-class_
