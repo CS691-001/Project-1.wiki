@@ -82,7 +82,7 @@ _Front End:_
 * _Browse through location listings._
 ***
 
-## _SPRINTS_
+## _SPRINT LOG_
 _Semester 1_
 * [_Sprint Log 1_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Semester%201/Sprint%20Log%20-%201.pdf)
 * [_Sprint Log 2_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Semester%201/Sprint%20Log%20-%202.pdf)
