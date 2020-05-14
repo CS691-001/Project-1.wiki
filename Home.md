@@ -3,7 +3,7 @@
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Priya.jpg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Karthik.jpg) 
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Bharath.jpg)
-![](https://github.com/CS691-001/Project-1/blob/master/Images/Sunil.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Images/Sunil.png)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Rahul.jpeg)
 ![](https://github.com/CS691-001/Project-1/blob/master/Images/Pranav.jpg)
 ***
