@@ -63,7 +63,7 @@ _Front End:_
 ## _TEST CASES_
 
 _Semester 1_
-* [_Sprint 4 Test Case_](https://github.com/CS691-001/Project-1/blob/master/Test%20Case/Sprint%204%20-%20Test%20Cases.pdf)
+* [_Sprint 4 Test Case_](https://github.com/CS691-001/Project-1/blob/master/Documents/Test%20Case/Sprint%204%20-%20Test%20Cases.pdf)
 
 
 ***
@@ -87,17 +87,17 @@ _Semester 1_
 
 ## _SPRINT LOG_
 _Semester 1_
-* [_Sprint Log 1_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Sprint%20Log%20-%201.pdf)
-* [_Sprint Log 2_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Sprint%20Log%20-%202.pdf)
-* [_Sprint Log 3_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Sprint%20Log%20-%203.pdf)
-* [_Sprint Log 4_](https://github.com/CS691-001/Project-1/blob/master/Sprint/Sprint%20Log%20-%204.pdf)
+* [_Sprint Log 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%201.pdf)
+* [_Sprint Log 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%202.pdf)
+* [_Sprint Log 3_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%203.pdf)
+* [_Sprint Log 4_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%204.pdf)
 ***
 ## _BURNDOWN CHARTS_
 _Semester 1_
-* [_Sprint 1 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%201%20-%20Burndown%20Chart.pdf)
-* [_Sprint 2 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%202%20-%20Burndown%20Chart.pdf)
-* [_Sprint 3 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%203%20-%20Burndown%20Chart.pdf)
-* [_Sprint 4 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%204%20-%20Burndown%20Chart.pdf)
+* [_Sprint 1 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%201%20-%20Burndown%20Chart.pdf)
+* [_Sprint 2 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%202%20-%20Burndown%20Chart.pdf)
+* [_Sprint 3 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%203%20-%20Burndown%20Chart.pdf)
+* [_Sprint 4 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%204%20-%20Burndown%20Chart.pdf)
 ***
 
 
@@ -107,9 +107,9 @@ _Paper:_ [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Pa
 ***
 ## _PRESENTATIONS_
 _Semester 1_
-* [_Presentation 1_](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%201.pptx)
+* [_Presentation 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Presentation%201.pptx)
 
-* [_Presentation 2_](https://github.com/CS691-001/Project-1/blob/master/Presentation/Presentation%202.pptx)
+* [_Presentation 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Presentation%202.pptx)
 ***
 
 
@@ -127,8 +127,8 @@ _Semester 1_
 ***
 ## _RETROSPECTIVE_
 _Semester 1_
-* [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Retrospectives/Sprint1%20-%20Navigo.pdf)
-* [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Retrospectives/Sprint2%20-%20Navigo.pdf)
+* [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Sprint1%20-%20Navigo.pdf)
+* [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Sprint2%20-%20Navigo.pdf)
 ***
 
 
