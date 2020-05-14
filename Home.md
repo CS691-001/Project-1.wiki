@@ -26,9 +26,7 @@ _The Application comes with a chatbot that simulates interactive human conversat
 ## _POSTER_
 ![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Poster.png)
 ***
-## _CALENDER_
 
-***
 ## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
 _Project Management Implementations:_
 * _Agile Methodologies_
@@ -120,6 +118,9 @@ _Semester 1_
 * _Zoom_
 * _In-class_
 * _Gmail_
+***
+## _CALENDER_
+
 ***
 ## _MINUTES OF MEETING_
 
