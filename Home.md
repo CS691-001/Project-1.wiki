@@ -99,15 +99,17 @@ _Semester 1_
 ***
 
 
-## _TECHNICAL PAPER_
-
-_Paper:_ [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo.pdf)
+_Paper:_ [_Navigo_]
 ***
 ## _PRESENTATIONS_
 _Semester 1_
-* [_Presentation 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Presentation%201.pptx)
+* [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%201%20-%20Presentation.pdf)
 
-* [_Presentation 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Presentation%202.pptx)
+* [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%202%20-%20Presentation.pdf)
+
+* [_Sprint 3 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo.pdf)
+
+* [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%204%20-%20Presentation.pdf)
 ***
 
 
