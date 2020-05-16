@@ -22,8 +22,8 @@ _Sunil Kumar - Frontend/Backend Developer_(sm12210n@pace.edu) <br>
 _Navigo is an application that helps the end-users to take a picture and provides information related to the picture (address details, Contact info, travel duration, Travel Directions, Travel cost, fares, office hours, Hotels nearby redirecting to the website, etc). The end-users have multiple options such as Scanning a picture, searching and also can use voice recognition for quick search. This application combines all applications such has maps, places to visit, hotels Recommendations. The computer science framework of this application consists of machine learning, artificial intelligence, model training and testing, and natural language processing._
 
 _The Application comes with a chatbot that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals._
+_(www.navigo4u.com)_
 ***
-## _WEBSITE:_ www.navigo4u.com
 
 ## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
 _Project Management Implementations:_
