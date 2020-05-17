@@ -26,26 +26,7 @@ _(www.navigo4u.com)_
 ***
 
 ## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
-_Project Management Implementations:_
-* _Agile Methodologies_
-* _Scrum Framework_
 
-_Source Code Management:_
-* _Github_
-
-_Programming Languages:_
-* _Java_
-* _Tensorflow_
-* _HTML_
-* _CSS_
-* _JavaScript_
-
-_Database and Web Hosting:_ 
-* _Bluehost and Google Firebase_
-
-_Machine Learning Tools:_
-* _Google Colaboratory and GPU Resources_
-* _Amazon AWS - Lexa, Rekognition_
 ![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Technologies%20Used.png)
 ***
 ## _ARCHITECTURE AND DESIGN_
