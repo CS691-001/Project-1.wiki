@@ -52,6 +52,7 @@ _Semester 1_
 
 ***
 ## _ACCEPTANCE CRITERIA_
+![](https://github.com/CS691-001/Project-1/blob/master/Documents/Acceptance%20Criteria/Acceptance%20Criteria.png)
 
 ***
 
