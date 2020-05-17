@@ -46,6 +46,7 @@ _Database and Web Hosting:_
 _Machine Learning Tools:_
 * _Google Colaboratory and GPU Resources_
 * _Amazon AWS - Lexa, Rekognition_
+![](https://github.com/CS691-001/Project-1/blob/master/Web%20Page%20Pics/Technologies%20Used.png)
 ***
 ## _ARCHITECTURE AND DESIGN_
 
