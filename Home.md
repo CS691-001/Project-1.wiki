@@ -86,11 +86,8 @@ _Semester 1_
 ## _PRESENTATIONS_
 _Semester 1_
 * [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%201%20-%20Presentation.pptx)
-
 * [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%202%20-%20Presentation.pptx)
-
 * [_Sprint 3 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo.pdf)
-
 * [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%204%20-%20Presentation.pptx)
 ***
 ## _Demo_
