@@ -13,7 +13,7 @@
 _Indira Priyadarshini - Product Owner/Scrum Master_ (is13658n@pace.edu) <br>
 _Kartik Kannan        - Database Admin_(kk96691n@pace.edu) <br>
 _Sai Bharath Reddy V  - Backend Developer_ (sv90693n@pace.edu) <br>
-_Pranav Kullappa      - Tester_ (pk73658n@pace.edu) <br>
+_Pranav Kullappa      - QA_ (pk73658n@pace.edu) <br>
 _Rahul Shah           - Backend Developer_ (rs15193n@pace.edu) <br>
 _Sunil Kumar          - Frontend/Backend Developer_(sm12210n@pace.edu) <br> 
 ***
