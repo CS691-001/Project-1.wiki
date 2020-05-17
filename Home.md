@@ -91,6 +91,7 @@ _Semester 1_
 * [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/Sprint%204%20-%20Presentation.pptx)
 ***
 ## _Demo_
+_Semester 1_
 [_Sprint 4 - Video_](https://github.com/CS691-001/Project-1/blob/master/Documents/Demo%20Video/Sprint%204%20-%20Video%20Demo.mp4)
 ***
 
