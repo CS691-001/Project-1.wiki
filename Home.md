@@ -62,13 +62,8 @@ _Semester 1_
 
 ## _MVP_
 ![](https://github.com/CS691-001/Project-1/blob/master/Documents/MVP/MVP%20-%204.1.jpg)
-1[](https://github.com/CS691-001/Project-1/blob/master/Documents/MVP/MVP%20-%204.2.jpg)
+![](https://github.com/CS691-001/Project-1/blob/master/Documents/MVP/MVP%20-%204.2.jpg)
 
-* _Creating an account(sign up) and login._
-* _Performing image search based on user's input._
-* _Scanning and uploading the picture._
-* _Receive information based on picture. (location hours, website, other information)_
-* _Browse through location listings._
 ***
 
 ## _SPRINT LOG_
