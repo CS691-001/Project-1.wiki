@@ -48,7 +48,10 @@ _Semester 1_
 
 ***
 ## _USER STORY_
-
+_Semester 1_
+* [_Sprint 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Sprint%201%20-%20User%20Story.pptx)
+* [_Sprint 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Sprint%202%20-%20User%20Story.pptx)
+* [_Sprint 4_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Sprint%204%20-%20User%20Story.pptx)
 
 ***
 ## _ACCEPTANCE CRITERIA_
