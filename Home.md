@@ -89,7 +89,7 @@ _Semester 1_
 ***
 ## _Demo_
 _Semester 1_
-* [_Sprint 4 - Video_](https://youtu.be/mAiACVCvmz4)
+* [_Sprint 4 - Video_](https://youtu.be/hz8gLirll4M)
 ***
 
 ## _COMMUNICATION_
