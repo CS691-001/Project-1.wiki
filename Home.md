@@ -95,6 +95,11 @@ _Semester 2_
 ## _Demo_
 _Semester 1_
 * [_Sprint 4 - Video_](https://youtu.be/hz8gLirll4M)
+
+_Semester 2_
+* [_Sprint 1 - Video_](https://youtu.be/5wjEBH7cYXY)
+* [_Sprint 2 - Video_](https://youtu.be/nhPNJJq7hvc)
+
 ***
 
 ## _COMMUNICATION_
