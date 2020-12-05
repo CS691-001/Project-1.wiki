@@ -40,6 +40,11 @@ _Front End:_
 * _User Login Page_
 * _User Registration Page_
 * _Chatbot Text Window_
+* _Navigo Merch Store_
+
+_Design:_
+* [_Navigo - Architecure_](https://github.com/CS691-001/Project-1/blob/master/Documents/Architecture/Architecutre%20Design%20-%20Navigo.jpg)
+* [_Navigo Merchant - Architecure_](https://github.com/CS691-001/Project-1/blob/master/Documents/Architecture/Architecutre%20Design%20-%20Navigo%20Merch.JPG)
 ***
 ## _TEST CASES_
 
