@@ -35,13 +35,13 @@ _(www.navigo4u.com)_
 _Front End:_
 * _Bluehost Web Hosting_
 * _Landing Page_
-* _About us Page_ * _Search Bar_
+* _About us Page_ 
 * _Contact Page_
 * _User Login Page_
 * _User Registration Page_
 * _Chatbot Text Window_
 * _User Dashboard_
-
+* _Search Bar_
 * _Navigo Merch Store_
 
 _Design:_
