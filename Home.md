@@ -83,13 +83,13 @@ _Semester 1_
 ***
 ## _PRESENTATIONS_
 _Semester 1_
-* [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%201%20-%20Presentation.pptx)
-* [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%202%20-%20Presentation.pptx)
+* [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%201%20-%20Presentation.pdf)
+* [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%202%20-%20Presentation.pdf)
 * [_Sprint 3 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo.pdf)
-* [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%204%20-%20Presentation.pptx)
+* [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%204%20-%20Presentation.pdf)
 
 _Semester 2_
-* [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint1%20-%20Presentation.pdf)
+* [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%201%20-%20Presentation.pdf)
 * [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%202%20-%20Presentation.pdf)
 * [_Sprint 3 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%203%20-%20Presentation.pdf)
 * [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%204%20-%20Presentation.pdf)
