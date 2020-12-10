@@ -74,6 +74,10 @@ _Semester 1_
 
 ***
 
+## _User Manual_
+* [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/User%20manual_Navigo.pdf)
+***
+
 ## _SPRINT LOG_
 _Semester 1_
 * [_Sprint Log 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%201.pdf)
@@ -88,6 +92,11 @@ _Semester 1_
 * [_Sprint 3 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%203%20-%20Burndown%20Chart.pdf)
 * [_Sprint 4 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%204%20-%20Burndown%20Chart.pdf)
 ***
+
+## _Agile Project Schedule_
+* [_Schedule_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Agile%20Project%20Schedule.xlsx)
+***
+
 ## _PRESENTATIONS_
 _Semester 1_
 * [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%201%20-%20Presentation.pdf)
