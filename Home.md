@@ -126,9 +126,9 @@ _Semester 2_
 
 ***
 
-## _TECHNOLOGY TOOLS AND PROJECT MANAGEMENT_
+## _TECHNICAL PAPERS_
 * [_Semester 1 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%201.pdf)
-* [_Semester 1 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%202.pdf)
+* [_Semester 2 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%202.pdf)
 ***
 
 ## _INSTALLATION DOCUMENT_
