@@ -74,8 +74,12 @@ _Semester 1_
 
 ***
 
-## _User Manual_
+## _USER MANUAL_
 * [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/User%20manual_Navigo.pdf)
+***
+
+## _USER CASES_
+* [_NavigoMerch_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Use%20Cases%20-%20NavigoMerch.pdf)
 ***
 
 ## _SPRINT LOG_
@@ -93,7 +97,7 @@ _Semester 1_
 * [_Sprint 4 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%204%20-%20Burndown%20Chart.pdf)
 ***
 
-## _Agile Project Schedule_
+## _AGILE PROJECT SCHEDULE_
 * [_Schedule_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Agile%20Project%20Schedule.xlsx)
 ***
 
@@ -120,6 +124,10 @@ _Semester 2_
 * [_Sprint 3 - Video_](https://youtu.be/t_zbfhCBU1k)
 * [_Sprint 4 - Video_](https://youtu.be/ED7CwTvRY7k)
 
+***
+
+## _INSTALLATION DOCUMENT_
+* [_Installation Manual_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Installation%20Document.pdf)
 ***
 
 ## _COMMUNICATION_
