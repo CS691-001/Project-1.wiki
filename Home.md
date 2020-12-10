@@ -50,8 +50,7 @@ _Design:_
 ***
 ## _TEST CASES_
 
-_Semester 1_
-* [_Sprint 4 Test Case_](https://github.com/CS691-001/Project-1/blob/master/Documents/Test%20Case/Sprint%204%20-%20Test%20Cases.pdf)
+* [_Test Case_](https://github.com/CS691-001/Project-1/blob/master/Documents/Test%20Case/Sprint%204%20-%20Test%20Cases.pdf)
 
 
 ***
@@ -78,7 +77,7 @@ _Semester 1_
 * [_Navigo_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/User%20manual_Navigo.pdf)
 ***
 
-## _USER CASES_
+## _USE CASES_
 * [_NavigoMerch_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Use%20Cases%20-%20NavigoMerch.pdf)
 ***
 
