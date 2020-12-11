@@ -82,14 +82,14 @@ _Semester 1_
 ***
 
 ## _SPRINT LOG_
-_Semester 1_
+_Project 1_
 * [_Sprint Log 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%201.pdf)
 * [_Sprint Log 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%202.pdf)
 * [_Sprint Log 3_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%203.pdf)
 * [_Sprint Log 4_](https://github.com/CS691-001/Project-1/blob/master/Documents/Sprint/Sprint%20Log%20-%204.pdf)
 ***
 ## _BURNDOWN CHARTS_
-_Semester 1_
+_Project 1_
 * [_Sprint 1 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%201%20-%20Burndown%20Chart.pdf)
 * [_Sprint 2 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%202%20-%20Burndown%20Chart.pdf)
 * [_Sprint 3 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%203%20-%20Burndown%20Chart.pdf)
@@ -101,13 +101,13 @@ _Semester 1_
 ***
 
 ## _PRESENTATIONS_
-_Semester 1_
+_Project 1_
 * [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%201%20-%20Presentation.pdf)
 * [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%202%20-%20Presentation.pdf)
 * [_Sprint 3 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%201.pdf)
 * [_Sprint 4 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20691%20-%20Sprint/Sprint%204%20-%20Presentation.pdf)
 
-_Semester 2_
+_Project 2_
 * [_Sprint 1 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%201%20-%20Presentation.pdf)
 * [_Sprint 2 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%202%20-%20Presentation.pdf)
 * [_Sprint 3 - Presentation_](https://github.com/CS691-001/Project-1/blob/master/Documents/Presentation/CS%20692%20-%20Sprint/Sprint%203%20-%20Presentation.pdf)
@@ -115,10 +115,10 @@ _Semester 2_
 ***
 
 ## _Demo_
-_Semester 1_
+_Project 1_
 * [_Sprint 4 - Video_](https://youtu.be/hz8gLirll4M)
 
-_Semester 2_
+_Project 2_
 * [_Sprint 1 - Video_](https://youtu.be/5wjEBH7cYXY)
 * [_Sprint 2 - Video_](https://youtu.be/38agyewZMPg)
 * [_Sprint 3 - Video_](https://youtu.be/t_zbfhCBU1k)
@@ -127,8 +127,8 @@ _Semester 2_
 ***
 
 ## _TECHNICAL PAPERS_
-* [_Semester 1 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%201.pdf)
-* [_Semester 2 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%202.pdf)
+* [_Project 1 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%201.pdf)
+* [_Project 2 - Technical Paper_](https://github.com/CS691-001/Project-1/blob/master/Tech%20Paper/Navigo%20-%20Sprint%202.pdf)
 ***
 
 ## _INSTALLATION DOCUMENT_
@@ -142,12 +142,14 @@ _Semester 2_
 * _Gmail_
 ***
 ## _CALENDAR_
-_Semester 1_
+_Project 1_
 * [_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-1.pdf)
+_Project 2_
+* [_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-2.pdf)
 
 ***
 ## _MINUTES OF MEETING_
-_Semester 1_
+_Project 1_
 * [_MOM 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_1.pdf)
 * [_MOM 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_2.pdf)
 * [_MOM 3_](https://github.com/CS691-001/Project-1/blob/master/Documents/MOM/MOM_3.pdf)
@@ -159,13 +161,13 @@ _Semester 1_
 
 ***
 ## _RETROSPECTIVE_
-_Semester 1_
+_Project 1_
 * [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%201/Sprint1%20-%20Navigo.pdf)
 * [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%201/Sprint2%20-%20Navigo.pdf)
 * [_Sprint 3 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%201/Sprint3%20-%20Navigo.pdf)
 * [_Sprint 4 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%201/Sprint4%20-%20Navigo.pdf)
 
-_Semester 2_
+_Project 2_
 * [_Sprint 1 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%202/Sprint1%20-%20Navigo.pdf)
 * [_Sprint 2 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%202/Sprint2%20-%20Navigo.pdf)
 * [_Sprint 3 - Retrospective_](https://github.com/CS691-001/Project-1/blob/master/Documents/Retrospectives/Semester%202/Sprint3%20-%20Navigo.pdf)
