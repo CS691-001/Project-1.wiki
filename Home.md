@@ -142,10 +142,8 @@ _Project 2_
 * _Gmail_
 ***
 ## _CALENDAR_
-_Project 1_
-* [_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-1.pdf)
-_Project 2_
-* [_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-2.pdf)
+* [_Project 1_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-1.pdf)
+* [_Project 1_Calendar_](https://github.com/CS691-001/Project-1/blob/master/Documents/Calendar/Calender-Semester-2.pdf)
 
 ***
 ## _MINUTES OF MEETING_
