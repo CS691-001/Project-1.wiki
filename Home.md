@@ -94,6 +94,7 @@ _Project 1_
 * [_Sprint 2 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%202%20-%20Burndown%20Chart.pdf)
 * [_Sprint 3 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%203%20-%20Burndown%20Chart.pdf)
 * [_Sprint 4 Burndown Chart_](https://github.com/CS691-001/Project-1/blob/master/Documents/Burndown%20Charts/Burndown%20Charts%20-%20Sprint%204%20-%20Burndown%20Chart.pdf)
+
 _Project 2_
 * [_Agile Project Schedule_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20manual/Agile%20Project%20Schedule.xlsx)
 ***
