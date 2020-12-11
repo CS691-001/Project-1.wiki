@@ -55,7 +55,7 @@ _Design:_
 
 ***
 ## _USER STORY_
-_Semester 1_
+_Project 1_
 * [_Sprint 1_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Semester%201/Sprint%201%20-%20User%20Story.pdf)
 * [_Sprint 2_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Semester%201/Sprint%202%20-%20User%20Story.pdf)
 * [_Sprint 4_](https://github.com/CS691-001/Project-1/blob/master/Documents/User%20Stories/Semester%201/Sprint%204%20-%20User%20Story.pdf)
