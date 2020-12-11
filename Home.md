@@ -122,7 +122,7 @@ _Semester 2_
 * [_Sprint 1 - Video_](https://youtu.be/5wjEBH7cYXY)
 * [_Sprint 2 - Video_](https://youtu.be/38agyewZMPg)
 * [_Sprint 3 - Video_](https://youtu.be/t_zbfhCBU1k)
-* [_Sprint 4 - Video_](https://youtu.be/ED7CwTvRY7k)
+* [_Sprint 4 - Video_](https://youtu.be/umOYbqiVOHA)
 
 ***
 
